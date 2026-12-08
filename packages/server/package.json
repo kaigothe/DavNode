@@ -20,6 +20,6 @@
   "devDependencies": {
     "@types/express": "^5.0.6",
     "parse-prometheus-text-format": "^1.1.1",
-    "xmlbuilder2": "^4.0.3"
+    "xmlbuilder2": "^4.1.0"
   }
 }
